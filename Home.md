@@ -4,7 +4,7 @@ Welcome to the [tng-cat](https://github.com/panstav1/tng-cat) wiki repository. I
 
 ## Contents
 * [Introduction](https://github.com/panstav1/tng-cat/wiki/Introduction)
-* [General Description of Catalogues API](https://github.com/panstav1/tng-cat/wiki/General-Description-of-Catalogues-API)
+* [General Description of Catalogues API](https://github.com/panstav1/tng-cat/wiki/General-Description-of-the-Catalogues'-API)
 * [Storage of 5GTANGO Packages and Arbitrary Files](https://github.com/panstav1/tng-cat/wiki/Storage-of-5GTANGO-packages-and-Arbitrary-Files)
 * [Storage of Package Descriptors (PD)](https://github.com/panstav1/tng-cat/wiki/Storage-of-Package-Descriptors-(PD))
 * [Storage of Virtualized Network Functions (VNF)](https://github.com/panstav1/tng-cat/wiki/Storage-of-Virtualized-Network-Functions-(VNF))
