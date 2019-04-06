@@ -36,14 +36,15 @@ curl -H "Content-Type: application/json" <base URL>/api/v2/files
 ```
 ### Retrieve metadata of 5GTANGO Package using the UUID
 The request can be created with _json_ or _yml_ extension format of the response. An example in _json_ format is:
-
+```sh
 curl -H "Content-type:application/json" <base URL>/api/v2/tgo-packages/c382c6d1-41c9-42cb-b442-44f434d86ba9
+```
 
 ### Retrieve metadata of arbitrary file using the UUID
 The request can be created with _json_ or _yml_ extension format of the response. An example in _json_ format is:
-
+```sh
 curl -H "Content-type:application/json" <base URL>/api/v2/files/c382c6d1-41c9-42cb-b442-44f434d86ba9
-
+```
 ### Retrieve the binary data of 5GTANGO Package using the uuid
 To receive the raw data response of a 5GTANGO package, the request can be created by setting the header `Content-Type` as `application/zip`, similar to the following example:
 ```sh
