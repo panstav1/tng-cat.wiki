@@ -1,4 +1,16 @@
-ptors
+In this page, the documentation of the API regarding the Virtualized Network Function Descriptors (VNFD) storage is provided. Last but not least, the API reference of <base_url> can be found [here](https://github.com/panstav1/tng-cat/wiki/General-Description-of-the-Catalogues'-API#api-reference).
+
+## POST method
+The POST method provides the upload of VNF descriptors. The upload of a VNF descriptor with _json_ or _yml_ extension format is available through a POST endpoint. For example, in order to upload the descriptor _vnfd_example.json_, the endpoint is composed as:
+```sh
+curl -X POST --data-binary @vnfd_example.json -H "Content-type:application/json" <base URL>/api/v2/vnfs
+```
+The header of Content-Type must be the corresponding with the format of the file upload. Also, the above endpoint assumes that the descriptor _vnfd_example.json_ is located at the current directory. In any other occasion, the provision of the full path is a necessity. The Catalogues API will return a universally unique identifier (UUID) which is used to reference the specific descriptor in the endpoints below.
+
+## GET method
+The GET method provides the retrieval of VNF descriptors. Dependent on the request, different endpoints are created and analyzed below.
+
+### List all the available VNF descriptors
 The request can be created with _json_ or _yml_ extension format of the response. An example in _json_ format is:
 ```sh
 curl -H "Content-type:application/json" <base URL>/api/v2/vnfs
